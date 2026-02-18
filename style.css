@@ -1,0 +1,39 @@
+
+#carrito-contenedor {
+    position: fixed;
+    top: 30px;
+    right: -400px;
+    width: 350px;
+    height: 500px;
+    background-color: white;
+    box-shadow: -2px 0 5px rgba(0, 0, 0, 0.2);
+    transition: right 0.3s ease-out;
+    z-index: 1000px;
+    padding: 20px;
+    border-radius: 9px;
+    box-sizing: border-box;
+}
+
+#carrito-contenedor.mostrar-carrito {
+    right: 30px;
+}
+
+#btn-carrito {
+    margin: 20px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.carrito-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+}
+
+#btn-cerrar {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+}
